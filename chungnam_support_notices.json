@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T01:55:04+09:00",
+  "collectedAt": "2026-12-06T15:39:44+09:00",
   "sources": [
     {
       "id": "s1",
@@ -361,60 +361,60 @@
   ],
   "items": [
     {
-      "id": "07c67d9059307a6b7ac1367c",
+      "id": "2fe714a677cce5bc3c2478ce",
       "sourceId": "s44",
       "sourceName": "청양군청",
       "region": "청양",
       "title": "2023년 청양군 달라지는 제도 책자 게시",
-      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=4m7Asi67JtjPpwvr8UCiSYB0w25btKvkqfquMAYdQYctlFsEj3eOgurOxzlYEGS1.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=178991&searchCnd=&searchWrd=",
+      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=VUkXAmo1Jsl4aC3cE59ZFMEJdvioNA8D69m5WzchTvPByCv6jgOTGvgT1JDMtLZi.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=178991&searchCnd=&searchWrd=",
       "excerpt": "5 2023년 청양군 달라지는 제도 책자 게시 기획감사실 2023-05-10 26519",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "f8480f07cce05365335e9f52",
+      "id": "24fd85015ad371281877cc30",
       "sourceId": "s44",
       "sourceName": "청양군청",
       "region": "청양",
       "title": "2022년 청양군 달라지는 제도 책자 게시",
-      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=4m7Asi67JtjPpwvr8UCiSYB0w25btKvkqfquMAYdQYctlFsEj3eOgurOxzlYEGS1.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=167289&searchCnd=&searchWrd=",
+      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=VUkXAmo1Jsl4aC3cE59ZFMEJdvioNA8D69m5WzchTvPByCv6jgOTGvgT1JDMtLZi.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=167289&searchCnd=&searchWrd=",
       "excerpt": "4 2022년 청양군 달라지는 제도 책자 게시 기획감사실 2022-01-26 26562",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "56d58d76a38bbea40373db28",
+      "id": "5abf223a9ae0d56f6f336cae",
       "sourceId": "s44",
       "sourceName": "청양군청",
       "region": "청양",
       "title": "청양군 일상회복 추진단 회의자료 게시",
-      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=4m7Asi67JtjPpwvr8UCiSYB0w25btKvkqfquMAYdQYctlFsEj3eOgurOxzlYEGS1.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=165851&searchCnd=&searchWrd=",
+      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=VUkXAmo1Jsl4aC3cE59ZFMEJdvioNA8D69m5WzchTvPByCv6jgOTGvgT1JDMtLZi.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=165851&searchCnd=&searchWrd=",
       "excerpt": "3 청양군 일상회복 추진단 회의자료 게시 기획감사실 2021-11-26 25771",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "555ee4a8b310002a4766ffc1",
+      "id": "e0f91db348582efa37c2cddb",
       "sourceId": "s44",
       "sourceName": "청양군청",
       "region": "청양",
       "title": "정부 보조(지원)사업 2차분 게재",
-      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=4m7Asi67JtjPpwvr8UCiSYB0w25btKvkqfquMAYdQYctlFsEj3eOgurOxzlYEGS1.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=162372&searchCnd=&searchWrd=",
+      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=VUkXAmo1Jsl4aC3cE59ZFMEJdvioNA8D69m5WzchTvPByCv6jgOTGvgT1JDMtLZi.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=162372&searchCnd=&searchWrd=",
       "excerpt": "2 정부 보조(지원)사업 2차분 게재 기획감사실 2021-06-12 27708",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "bf97a0df87311ba89783de20",
+      "id": "0aa3e1fcac7c4e42d2ea129c",
       "sourceId": "s44",
       "sourceName": "청양군청",
       "region": "청양",
       "title": "정부 보조(지원)사업 1차분 게재",
-      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=4m7Asi67JtjPpwvr8UCiSYB0w25btKvkqfquMAYdQYctlFsEj3eOgurOxzlYEGS1.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=161999&searchCnd=&searchWrd=",
+      "url": "https://www.cheongyang.go.kr/cop/bbs/BBSMSTR_000000000870/selectBoardArticle.do;jsessionid=VUkXAmo1Jsl4aC3cE59ZFMEJdvioNA8D69m5WzchTvPByCv6jgOTGvgT1JDMtLZi.cy-was_servlet_engine1?kind=&mno=sitemap_02&nttId=161999&searchCnd=&searchWrd=",
       "excerpt": "1 정부 보조(지원)사업 1차분 게재 기획감사실 2021-05-27 26879",
       "published": null,
       "starts": null,
@@ -553,121 +553,121 @@
       "deadline": null
     },
     {
-      "id": "75f536bd7fc7c5a906cd43e6",
+      "id": "1ac17ede9b6d832d3b713307",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "2026년 OOO 종합감사 결과",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=198940&searchCnd=&searchWrd=",
-      "excerpt": "210 2026년 OOO 종합감사 결과 기획감사실 2026-10-18 417",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=198940&searchCnd=&searchWrd=",
+      "excerpt": "210 2026년 OOO 종합감사 결과 기획감사실 2026-10-18 422",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "c772999370fa9f54b102f4f7",
+      "id": "6155edc14fef9751c26aca97",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "2026년 OOO 종합감사 결과",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=198939&searchCnd=&searchWrd=",
-      "excerpt": "209 2026년 OOO 종합감사 결과 기획감사실 2026-10-18 310",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=198939&searchCnd=&searchWrd=",
+      "excerpt": "209 2026년 OOO 종합감사 결과 기획감사실 2026-10-18 315",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "b40b9e3f889ab8f9e74f74a5",
+      "id": "1c2ca659c2902d5f5e35dbb4",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "2026년 OOO 종합감사 결과",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=198938&searchCnd=&searchWrd=",
-      "excerpt": "208 2026년 OOO 종합감사 결과 기획감사실 2026-10-18 315",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=198938&searchCnd=&searchWrd=",
+      "excerpt": "208 2026년 OOO 종합감사 결과 기획감사실 2026-10-18 321",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "fbf5a15fd92824c383e7536a",
+      "id": "4be8156dc9469adc0c735c59",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "2026년 OOO 종합감사 결과",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=196581&searchCnd=&searchWrd=",
-      "excerpt": "207 2026년 OOO 종합감사 결과 기획감사실 2026-06-09 1163",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=196581&searchCnd=&searchWrd=",
+      "excerpt": "207 2026년 OOO 종합감사 결과 기획감사실 2026-06-09 1173",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "1b8b574f7314d0ed1fc913c5",
+      "id": "3c57b498fa5e44834f164afc",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "2026년 OOO 종합감사 결과 공개",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=195915&searchCnd=&searchWrd=",
-      "excerpt": "206 2026년 OOO 종합감사 결과 공개 기획감사실 2026-05-07 1277",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=195915&searchCnd=&searchWrd=",
+      "excerpt": "206 2026년 OOO 종합감사 결과 공개 기획감사실 2026-05-07 1288",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "31a15db5fdfd205de1a7cf93",
+      "id": "438eb02f3fd163226bc91597",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "2026년 OOO 종합감사 결과 공개",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=195914&searchCnd=&searchWrd=",
-      "excerpt": "205 2026년 OOO 종합감사 결과 공개 기획감사실 2026-05-07 1137",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=195914&searchCnd=&searchWrd=",
+      "excerpt": "205 2026년 OOO 종합감사 결과 공개 기획감사실 2026-05-07 1148",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "f27be15ac2ac490be041c5b7",
+      "id": "9a96b11237f6fed4f07e03eb",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "보령시 지속가능발전 기본계획",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=195202&searchCnd=&searchWrd=",
-      "excerpt": "204 보령시 지속가능발전 기본계획 기획감사실 2026-03-23 1265",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=195202&searchCnd=&searchWrd=",
+      "excerpt": "204 보령시 지속가능발전 기본계획 기획감사실 2026-03-23 1275",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "df75cd0cf3d9478a7cf9f75d",
+      "id": "3b7e5c2126599f32661e56d7",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "000감사결과 공개",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=194517&searchCnd=&searchWrd=",
-      "excerpt": "203 000감사결과 공개 기획감사실 2026-02-11 1374",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=194517&searchCnd=&searchWrd=",
+      "excerpt": "203 000감사결과 공개 기획감사실 2026-02-11 1384",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "c118bcb41b0d455264c03acc",
+      "id": "d4dcc135244cc774e3c6f9d4",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "000감사결과 공개",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=194243&searchCnd=&searchWrd=",
-      "excerpt": "202 000감사결과 공개 기획감사실 2026-01-29 1183",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=194243&searchCnd=&searchWrd=",
+      "excerpt": "202 000감사결과 공개 기획감사실 2026-01-29 1194",
       "published": null,
       "starts": null,
       "deadline": null
     },
     {
-      "id": "d3a84d507ba2abece51f40c8",
+      "id": "a61039fa3c9b6536cf606807",
       "sourceId": "s35",
       "sourceName": "보령시청",
       "region": "보령",
       "title": "000감사결과 공개",
-      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=41IEqGhJj97hfB638H44Txw1vtz0pdUdqoan9jOmGhgSKJaujyLSiRCpXGZrahcY.brwas1_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=194103&searchCnd=&searchWrd=",
-      "excerpt": "201 000감사결과 공개 기획감사실 2026-01-21 1156",
+      "url": "https://www.brcn.go.kr/cop/bbs/BBSMSTR_000000000264/selectBoardArticle.do;jsessionid=4IsyQHbaBIxIoFH6Emk7jI00dMhl2TqN6j6sjK5wP3BrJfMbjQrG6819q5zZBRw2.brwas2_servlet_engine1?bbsId=BBSMSTR_000000000264&isExpired=N&kind=&mno=sitemap_02&moveBbsId=&nttId=194103&searchCnd=&searchWrd=",
+      "excerpt": "201 000감사결과 공개 기획감사실 2026-01-21 1163",
       "published": null,
       "starts": null,
       "deadline": null
@@ -679,7 +679,7 @@
       "region": "당진",
       "title": "제5기 당진시 주민자치회 위원 공개모집 공고(대호지면)",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58377",
-      "excerpt": "당진시 공고 제2026-3013호 공고(일반공고) 제5기 당진시 주민자치회 위원 공개모집 공고(대호지면) 평생학습새마을과 2026-12-04 2026-12-04 ~ 2026-12-10 119",
+      "excerpt": "당진시 공고 제2026-3013호 공고(일반공고) 제5기 당진시 주민자치회 위원 공개모집 공고(대호지면) 평생학습새마을과 2026-12-04 2026-12-04 ~ 2026-12-10 141",
       "published": null,
       "starts": null,
       "deadline": null
@@ -691,7 +691,7 @@
       "region": "당진",
       "title": "2027년 당진시노인복지관 직원(사회복지사) 채용 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58374",
-      "excerpt": "당진시 공고 제2026-3011호 공고(채용공고) 2027년 당진시노인복지관 직원(사회복지사) 채용 공고 경로장애인과 2026-12-04 2026-12-04 ~ 2026-12-17 61",
+      "excerpt": "당진시 공고 제2026-3011호 공고(채용공고) 2027년 당진시노인복지관 직원(사회복지사) 채용 공고 경로장애인과 2026-12-04 2026-12-04 ~ 2026-12-17 74",
       "published": null,
       "starts": null,
       "deadline": null
@@ -703,7 +703,7 @@
       "region": "당진",
       "title": "식품위생 영업신고사항 직권말소 처분 알림 반송에 따른 공시송달 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58373",
-      "excerpt": "당진시 공고 제2026-3010호 공고(일반공고) 식품위생 영업신고사항 직권말소 처분 알림 반송에 따른 공시송달 공고 환경위생과 2026-12-04 2026-12-04 ~ 2026-12-16 48",
+      "excerpt": "당진시 공고 제2026-3010호 공고(일반공고) 식품위생 영업신고사항 직권말소 처분 알림 반송에 따른 공시송달 공고 환경위생과 2026-12-04 2026-12-04 ~ 2026-12-16 56",
       "published": null,
       "starts": null,
       "deadline": null
@@ -715,7 +715,7 @@
       "region": "당진",
       "title": "제5기 당진시 주민자치회 위원 공개모집 공고(송악읍, 신평면)",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58372",
-      "excerpt": "당진시 공고 제2026-3009호 공고(일반공고) 제5기 당진시 주민자치회 위원 공개모집 공고(송악읍, 신평면) 평생학습새마을과 2026-12-04 2026-12-04 ~ 2026-12-10 189",
+      "excerpt": "당진시 공고 제2026-3009호 공고(일반공고) 제5기 당진시 주민자치회 위원 공개모집 공고(송악읍, 신평면) 평생학습새마을과 2026-12-04 2026-12-04 ~ 2026-12-10 206",
       "published": null,
       "starts": null,
       "deadline": null
@@ -727,7 +727,7 @@
       "region": "당진",
       "title": "청소년수련관 조성사업 등 4개소 통합 감독 권한대행 등 건설사업관리용역 입찰공고 서면질의에 따른 회신",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58371",
-      "excerpt": "당진시 공고 제2026-3008호 공고(일반공고) 청소년수련관 조성사업 등 4개소 통합 감독 권한대행 등 건설사업관리용역 입찰공고 서면질의에 따른 회신 스마트도시과 2026-12-04 2026-12-04 ~ 2026-12-18 77",
+      "excerpt": "당진시 공고 제2026-3008호 공고(일반공고) 청소년수련관 조성사업 등 4개소 통합 감독 권한대행 등 건설사업관리용역 입찰공고 서면질의에 따른 회신 스마트도시과 2026-12-04 2026-12-04 ~ 2026-12-18 89",
       "published": null,
       "starts": null,
       "deadline": null
@@ -739,7 +739,7 @@
       "region": "당진",
       "title": "사기소천 개선복구사업(1공구)(장기계속) 전자입찰 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58369",
-      "excerpt": "당진시 공고 제2026-3006호 공고(입찰공고) 사기소천 개선복구사업(1공구)(장기계속) 전자입찰 공고 회계과 2026-12-04 2026-12-04 ~ 2026-12-10 47",
+      "excerpt": "당진시 공고 제2026-3006호 공고(입찰공고) 사기소천 개선복구사업(1공구)(장기계속) 전자입찰 공고 회계과 2026-12-04 2026-12-04 ~ 2026-12-10 58",
       "published": null,
       "starts": null,
       "deadline": null
@@ -751,7 +751,7 @@
       "region": "당진",
       "title": "당진시 상수도 급수공사 대행업소 선정결과 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58368",
-      "excerpt": "당진시 공고 제2026-3005호 공고(일반공고) 당진시 상수도 급수공사 대행업소 선정결과 공고 수도과 2026-12-04 2026-12-04 ~ 2026-12-14 82",
+      "excerpt": "당진시 공고 제2026-3005호 공고(일반공고) 당진시 상수도 급수공사 대행업소 선정결과 공고 수도과 2026-12-04 2026-12-04 ~ 2026-12-14 92",
       "published": null,
       "starts": null,
       "deadline": null
@@ -763,7 +763,7 @@
       "region": "당진",
       "title": "식품위생 영업신고사항 직권말소 처분 알림 반송에 따른 공시송달 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58367",
-      "excerpt": "당진시 공고 제2026-3004호 공고(일반공고) 식품위생 영업신고사항 직권말소 처분 알림 반송에 따른 공시송달 공고 환경위생과 2026-12-04 2026-12-04 ~ 2026-12-16 47",
+      "excerpt": "당진시 공고 제2026-3004호 공고(일반공고) 식품위생 영업신고사항 직권말소 처분 알림 반송에 따른 공시송달 공고 환경위생과 2026-12-04 2026-12-04 ~ 2026-12-16 56",
       "published": null,
       "starts": null,
       "deadline": null
@@ -775,7 +775,7 @@
       "region": "당진",
       "title": "자원순환센터 아스콘덧씌우기 포장공사 견적제출 안내 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58366",
-      "excerpt": "당진시 공고 제2026-3003호 공고(입찰공고) 자원순환센터 아스콘덧씌우기 포장공사 견적제출 안내 공고 회계과 2026-12-04 2026-12-04 ~ 2026-12-10 52",
+      "excerpt": "당진시 공고 제2026-3003호 공고(입찰공고) 자원순환센터 아스콘덧씌우기 포장공사 견적제출 안내 공고 회계과 2026-12-04 2026-12-04 ~ 2026-12-10 61",
       "published": null,
       "starts": null,
       "deadline": null
@@ -787,7 +787,7 @@
       "region": "당진",
       "title": "2027년도 연간 신호등 유지보수 공사(단가) 견적제출 안내 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58364",
-      "excerpt": "당진시 공고 제2026-3001호 공고(입찰공고) 2027년도 연간 신호등 유지보수 공사(단가) 견적제출 안내 공고 회계과 2026-12-04 2026-12-04 ~ 2026-12-10 48",
+      "excerpt": "당진시 공고 제2026-3001호 공고(입찰공고) 2027년도 연간 신호등 유지보수 공사(단가) 견적제출 안내 공고 회계과 2026-12-04 2026-12-04 ~ 2026-12-10 56",
       "published": null,
       "starts": null,
       "deadline": null
@@ -799,7 +799,7 @@
       "region": "당진",
       "title": "사업수행능력평가 업무중복도 평가자료 공개 [당진 신평 중블록 노후 상수관망 정비사업 기본 및 실시설계 용역]",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58356",
-      "excerpt": "당진시 공고 제2026-2995호 공고(일반공고) 사업수행능력평가 업무중복도 평가자료 공개 [당진 신평 중블록 노후 상수관망 정비사업 기본 및 실시설계 용역] 수도과 2026-12-04 2026-12-04 ~ 2026-12-11 51",
+      "excerpt": "당진시 공고 제2026-2995호 공고(일반공고) 사업수행능력평가 업무중복도 평가자료 공개 [당진 신평 중블록 노후 상수관망 정비사업 기본 및 실시설계 용역] 수도과 2026-12-04 2026-12-04 ~ 2026-12-11 53",
       "published": null,
       "starts": null,
       "deadline": null
@@ -811,7 +811,7 @@
       "region": "당진",
       "title": "재결신청서류 공고[송산(301호선) 농어촌도로확포장공사]",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58322",
-      "excerpt": "당진시 공고 제2026-2972호 공고(일반공고) 재결신청서류 공고[송산(301호선) 농어촌도로확포장공사] 농업정책과 2026-12-04 2026-12-04 ~ 2026-12-20 52",
+      "excerpt": "당진시 공고 제2026-2972호 공고(일반공고) 재결신청서류 공고[송산(301호선) 농어촌도로확포장공사] 농업정책과 2026-12-04 2026-12-04 ~ 2026-12-20 54",
       "published": null,
       "starts": null,
       "deadline": null
@@ -823,7 +823,7 @@
       "region": "당진",
       "title": "재결신청서류 공고[당진시 도시계획시설(도로: 중로1-307호) 사업]",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58298",
-      "excerpt": "당진시 공고 제2026-2951호 공고(일반공고) 재결신청서류 공고[당진시 도시계획시설(도로: 중로1-307호) 사업] 도로과 2026-12-04 2026-12-04 ~ 2026-12-19 61",
+      "excerpt": "당진시 공고 제2026-2951호 공고(일반공고) 재결신청서류 공고[당진시 도시계획시설(도로: 중로1-307호) 사업] 도로과 2026-12-04 2026-12-04 ~ 2026-12-19 65",
       "published": null,
       "starts": null,
       "deadline": null
@@ -835,7 +835,7 @@
       "region": "당진",
       "title": "장애인일자리 일반형(시간제) 참여자 모집공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58365",
-      "excerpt": "당진시 공고 제2026-3002호 공고(일반공고) 장애인일자리 일반형(시간제) 참여자 모집공고 경로장애인과 2026-12-03 2026-12-03 ~ 2026-12-18 126",
+      "excerpt": "당진시 공고 제2026-3002호 공고(일반공고) 장애인일자리 일반형(시간제) 참여자 모집공고 경로장애인과 2026-12-03 2026-12-03 ~ 2026-12-18 134",
       "published": null,
       "starts": null,
       "deadline": null
@@ -871,7 +871,7 @@
       "region": "당진",
       "title": "제5기 당진시 주민자치회 위원 공개모집 공고(당진3동)",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58360",
-      "excerpt": "당진시 공고 제2026-2998호 공고(일반공고) 제5기 당진시 주민자치회 위원 공개모집 공고(당진3동) 평생학습새마을과 2026-12-03 2026-12-03 ~ 2026-12-09 194",
+      "excerpt": "당진시 공고 제2026-2998호 공고(일반공고) 제5기 당진시 주민자치회 위원 공개모집 공고(당진3동) 평생학습새마을과 2026-12-03 2026-12-03 ~ 2026-12-09 197",
       "published": null,
       "starts": null,
       "deadline": null
@@ -907,7 +907,7 @@
       "region": "당진",
       "title": "2027년 상반기 우강면 주민자치센터 수강생 모집 공고",
       "url": "https://www.dangjin.go.kr/prog/publicNotice/kor/sub03_02_01_04/view.do?not_ancmt_mgt_no=58357",
-      "excerpt": "당진시 우강면 공고 제2026-34호 공고(일반공고) 2027년 상반기 우강면 주민자치센터 수강생 모집 공고 우강면 2026-12-03 2026-12-03 ~ 2026-12-14 74",
+      "excerpt": "당진시 우강면 공고 제2026-34호 공고(일반공고) 2027년 상반기 우강면 주민자치센터 수강생 모집 공고 우강면 2026-12-03 2026-12-03 ~ 2026-12-14 76",
       "published": null,
       "starts": null,
       "deadline": null
@@ -919,7 +919,7 @@
       "region": "공주",
       "title": "2027년 지역 대표예술단체 지원사업 예술단체(신규) 선정 공모",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17459&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "주요 2027년 지역 대표예술단체 지원사업 예술단체(신규) 선정 공모 535 2026.12.02",
+      "excerpt": "주요 2027년 지역 대표예술단체 지원사업 예술단체(신규) 선정 공모 580 2026.12.02",
       "published": null,
       "starts": null,
       "deadline": null
@@ -931,7 +931,7 @@
       "region": "공주",
       "title": "[사업공모] 2027 공주문화예술촌 레지던시 입주작가 모집 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17460&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "310 [사업공모] 2027 공주문화예술촌 레지던시 입주작가 모집 공고 503 2026.12.03",
+      "excerpt": "310 [사업공모] 2027 공주문화예술촌 레지던시 입주작가 모집 공고 570 2026.12.03",
       "published": null,
       "starts": null,
       "deadline": null
@@ -943,7 +943,7 @@
       "region": "공주",
       "title": "[사업공모] 2026 문화공간 어디쉐어 하숙동1번지(가을편) 프리마켓 참여자 모집 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17425&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "308 [사업공모] 2026 문화공간 어디쉐어 하숙동1번지(가을편) 프리마켓 참여자 모집 공고 658 2026.10.22",
+      "excerpt": "308 [사업공모] 2026 문화공간 어디쉐어 하숙동1번지(가을편) 프리마켓 참여자 모집 공고 663 2026.10.22",
       "published": null,
       "starts": null,
       "deadline": null
@@ -955,7 +955,7 @@
       "region": "공주",
       "title": "[사업공모] 2026 공주문화예술촌 스토리 콘텐츠 창작공간 청년 입주작가 수시모집 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17410&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "307 [사업공모] 2026 공주문화예술촌 스토리 콘텐츠 창작공간 청년 입주작가 수시모집 공고 1295 2026.10.02",
+      "excerpt": "307 [사업공모] 2026 공주문화예술촌 스토리 콘텐츠 창작공간 청년 입주작가 수시모집 공고 1305 2026.10.02",
       "published": null,
       "starts": null,
       "deadline": null
@@ -967,7 +967,7 @@
       "region": "공주",
       "title": "[사업공모] 백제문화전당 기념품숍 입점작가 추가공모 선정결과 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17409&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "306 [사업공모] 백제문화전당 기념품숍 입점작가 추가공모 선정결과 공고 439 2026.09.30",
+      "excerpt": "306 [사업공모] 백제문화전당 기념품숍 입점작가 추가공모 선정결과 공고 441 2026.09.30",
       "published": null,
       "starts": null,
       "deadline": null
@@ -979,7 +979,7 @@
       "region": "공주",
       "title": "[입찰공고] 유구읍·의당면 기록지 출판 및 감수 용역 평가위원(후보자) 재공개 모집 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17401&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "305 [입찰공고] 유구읍·의당면 기록지 출판 및 감수 용역 평가위원(후보자) 재공개 모집 공고 423 2026.09.17",
+      "excerpt": "305 [입찰공고] 유구읍·의당면 기록지 출판 및 감수 용역 평가위원(후보자) 재공개 모집 공고 428 2026.09.17",
       "published": null,
       "starts": null,
       "deadline": null
@@ -991,7 +991,7 @@
       "region": "공주",
       "title": "[사업공모] 2026년 백제문화전당 기념품숍 입점작가 추가모집 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17351&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "304 [사업공모] 2026년 백제문화전당 기념품숍 입점작가 추가모집 공고 707 2026.08.26",
+      "excerpt": "304 [사업공모] 2026년 백제문화전당 기념품숍 입점작가 추가모집 공고 709 2026.08.26",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1003,7 +1003,7 @@
       "region": "공주",
       "title": "[사업공모] 2026 하반기 시민문예아카데미 수강생 모집 결과 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17333&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "303 [사업공모] 2026 하반기 시민문예아카데미 수강생 모집 결과 공고 384 2026.08.25",
+      "excerpt": "303 [사업공모] 2026 하반기 시민문예아카데미 수강생 모집 결과 공고 385 2026.08.25",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1015,7 +1015,7 @@
       "region": "공주",
       "title": "[사업공모] 2026 제4회(10월) 공주그림상점로 참여예술인 모집 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17316&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "302 [사업공모] 2026 제4회(10월) 공주그림상점로 참여예술인 모집 공고 570 2026.08.18",
+      "excerpt": "302 [사업공모] 2026 제4회(10월) 공주그림상점로 참여예술인 모집 공고 572 2026.08.18",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1027,7 +1027,7 @@
       "region": "공주",
       "title": "[사업공모] AI 대항해 시대, 공주 관광 활성화 아이디어 공모전 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=72&boardNo=17293&menuLevel=2&menuNo=226&searchCategory=&searchType=&searchWord=",
-      "excerpt": "301 [사업공모] AI 대항해 시대, 공주 관광 활성화 아이디어 공모전 공고 1392 2026.08.05",
+      "excerpt": "301 [사업공모] AI 대항해 시대, 공주 관광 활성화 아이디어 공모전 공고 1394 2026.08.05",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1039,7 +1039,7 @@
       "region": "공주",
       "title": "2027년 백제문화전당 상반기 정기대관 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=127&boardNo=17423&menuLevel=2&menuNo=225&searchCategory=&searchType=&searchWord=",
-      "excerpt": "592 2027년 백제문화전당 상반기 정기대관 공고 1627 2026.10.21",
+      "excerpt": "592 2027년 백제문화전당 상반기 정기대관 공고 1639 2026.10.21",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1051,7 +1051,7 @@
       "region": "공주",
       "title": "2026년 백제문화전당 2차 수시대관 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=127&boardNo=17418&menuLevel=2&menuNo=225&searchCategory=&searchType=&searchWord=",
-      "excerpt": "591 2026년 백제문화전당 2차 수시대관 공고 1798 2026.10.08",
+      "excerpt": "591 2026년 백제문화전당 2차 수시대관 공고 1800 2026.10.08",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1063,7 +1063,7 @@
       "region": "공주",
       "title": "2026년 백제문화전당 수시대관 공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=127&boardNo=17373&menuLevel=2&menuNo=225&searchCategory=&searchType=&searchWord=",
-      "excerpt": "590 2026년 백제문화전당 수시대관 공고 1339 2026.08.31",
+      "excerpt": "590 2026년 백제문화전당 수시대관 공고 1341 2026.08.31",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1075,7 +1075,7 @@
       "region": "공주",
       "title": "2026년도 1967호서극장 수시대관공고",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=127&boardNo=17326&menuLevel=2&menuNo=225&searchCategory=&searchType=&searchWord=",
-      "excerpt": "589 2026년도 1967호서극장 수시대관공고 3264 2026.08.20",
+      "excerpt": "589 2026년도 1967호서극장 수시대관공고 3268 2026.08.20",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1087,7 +1087,7 @@
       "region": "공주",
       "title": "2026년 공주 국가유산 야행 '147 야시장: 공주 프리마켓' 판매자 모집",
       "url": "https://www.gongjucf.or.kr:443/gongjucf/board/read?boardManagementNo=127&boardNo=17319&menuLevel=2&menuNo=225&searchCategory=&searchType=&searchWord=",
-      "excerpt": "588 2026년 공주 국가유산 야행 '147 야시장: 공주 프리마켓' 판매자 모집 1760 2026.08.19",
+      "excerpt": "588 2026년 공주 국가유산 야행 '147 야시장: 공주 프리마켓' 판매자 모집 1761 2026.08.19",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1159,7 +1159,7 @@
       "region": "충남 전체",
       "title": "충청남도 가축분뇨관리기본계획 전략환경영향평가서 및 기후변화영향평가서 행정예고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187231&sdate=2025-12-06",
-      "excerpt": "공고 2026-2177 충청남도 가축분뇨관리기본계획 전략환경영향평가서 및 기후변화영향평가서 행정예고 기후환경산림국 물관리정책과 2026-12-05 70",
+      "excerpt": "공고 2026-2177 충청남도 가축분뇨관리기본계획 전략환경영향평가서 및 기후변화영향평가서 행정예고 기후환경산림국 물관리정책과 2026-12-05 124",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1171,7 +1171,7 @@
       "region": "충남 전체",
       "title": "건설업 폐업신고에 따른 등록말소 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187184&sdate=2025-12-06",
-      "excerpt": "공고 2026-2176 건설업 폐업신고에 따른 등록말소 공고 건설교통국 건설정책과 2026-12-04 162",
+      "excerpt": "공고 2026-2176 건설업 폐업신고에 따른 등록말소 공고 건설교통국 건설정책과 2026-12-04 211",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1183,7 +1183,7 @@
       "region": "충남 전체",
       "title": "건설업 폐업신고에 따른 등록말소 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187162&sdate=2025-12-06",
-      "excerpt": "공고 2026-2174 건설업 폐업신고에 따른 등록말소 공고 건설교통국 건설정책과 2026-12-04 177",
+      "excerpt": "공고 2026-2174 건설업 폐업신고에 따른 등록말소 공고 건설교통국 건설정책과 2026-12-04 229",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1195,7 +1195,7 @@
       "region": "충남 전체",
       "title": "건설업 폐업신고에 따른 등록말소 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187164&sdate=2025-12-06",
-      "excerpt": "공고 2026-2173 건설업 폐업신고에 따른 등록말소 공고 건설교통국 건설정책과 2026-12-04 175",
+      "excerpt": "공고 2026-2173 건설업 폐업신고에 따른 등록말소 공고 건설교통국 건설정책과 2026-12-04 227",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1207,7 +1207,7 @@
       "region": "충남 전체",
       "title": "2027년 충청권 통일+센터 기간제근로자 채용 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187195&sdate=2025-12-06",
-      "excerpt": "공고 2026-2169 2027년 충청권 통일+센터 기간제근로자 채용 공고 자치행정국 자치행정과 2026-12-04 215",
+      "excerpt": "공고 2026-2169 2027년 충청권 통일+센터 기간제근로자 채용 공고 자치행정국 자치행정과 2026-12-04 357",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1219,7 +1219,7 @@
       "region": "충남 전체",
       "title": "「시각장애인안마사파견사업」 수행기관 선정결과 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187155&sdate=2025-12-06",
-      "excerpt": "공고 2026-2166 「시각장애인안마사파견사업」 수행기관 선정결과 공고 AI기본사회보건복지실 충효예기획관 장애인정책과 2026-12-04 155",
+      "excerpt": "공고 2026-2166 「시각장애인안마사파견사업」 수행기관 선정결과 공고 AI기본사회보건복지실 충효예기획관 장애인정책과 2026-12-04 191",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1231,7 +1231,7 @@
       "region": "충남 전체",
       "title": "지역사회서비스청년사업단 수탁기관 선정결과 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187153&sdate=2025-12-06",
-      "excerpt": "공고 2026-2164 지역사회서비스청년사업단 수탁기관 선정결과 공고 AI기본사회보건복지실 통합돌봄복지과 2026-12-04 148",
+      "excerpt": "공고 2026-2164 지역사회서비스청년사업단 수탁기관 선정결과 공고 AI기본사회보건복지실 통합돌봄복지과 2026-12-04 169",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1243,7 +1243,7 @@
       "region": "충남 전체",
       "title": "2027년 충청남도 민간데이터 구매 사업 제안서 평가위원(후보자) 모집 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187146&sdate=2025-12-06",
-      "excerpt": "공고 2026-2161 2027년 충청남도 민간데이터 구매 사업 제안서 평가위원(후보자) 모집 공고 기획조정실 AI정보화담당관 2026-12-04 400",
+      "excerpt": "공고 2026-2161 2027년 충청남도 민간데이터 구매 사업 제안서 평가위원(후보자) 모집 공고 기획조정실 AI정보화담당관 2026-12-04 475",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1255,7 +1255,7 @@
       "region": "충남 전체",
       "title": "「2027년 충남데이터포털 올담 운영 및 유지관리」사업 제안서 평가위원(후보자) 모집 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187148&sdate=2025-12-06",
-      "excerpt": "공고 2026-2154 「2027년 충남데이터포털 올담 운영 및 유지관리」사업 제안서 평가위원(후보자) 모집 공고 기획조정실 AI정보화담당관 2026-12-04 383",
+      "excerpt": "공고 2026-2154 「2027년 충남데이터포털 올담 운영 및 유지관리」사업 제안서 평가위원(후보자) 모집 공고 기획조정실 AI정보화담당관 2026-12-04 456",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1267,7 +1267,7 @@
       "region": "충남 전체",
       "title": "건설산업기본법 위반 건설사업자 행정처분(영업정지, 등록말소) 공고",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?cl1CdValue=&edate=2026-12-06&menuNo=500487&nttId=2187150&sdate=2025-12-06",
-      "excerpt": "공고 2026-2144 건설산업기본법 위반 건설사업자 행정처분(영업정지, 등록말소) 공고 건설교통국 건설정책과 2026-12-04 96",
+      "excerpt": "공고 2026-2144 건설산업기본법 위반 건설사업자 행정처분(영업정지, 등록말소) 공고 건설교통국 건설정책과 2026-12-04 113",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1279,7 +1279,7 @@
       "region": "충남 전체",
       "title": "2026년 지방보조금 부정수급 집중 신고기간 운영('26. 12. 1. ~ 12. 31.)",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/view.do?menuNo=500452&nttId=2186697&pageUnit=10",
-      "excerpt": "20 2026년 지방보조금 부정수급 집중 신고기간 운영('26. 12. 1. ~ 12. 31.) 예산담당관 2026-11-26 329",
+      "excerpt": "20 2026년 지방보조금 부정수급 집중 신고기간 운영('26. 12. 1. ~ 12. 31.) 예산담당관 2026-11-26 341",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1303,7 +1303,7 @@
       "region": "충남 전체",
       "title": "2025 회계연도 지방보조금 총괄정산",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/view.do?menuNo=500452&nttId=2179103&pageUnit=10",
-      "excerpt": "18 2025 회계연도 지방보조금 총괄정산 예산담당관 2026-06-22 4865",
+      "excerpt": "18 2025 회계연도 지방보조금 총괄정산 예산담당관 2026-06-22 4972",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1315,7 +1315,7 @@
       "region": "충남 전체",
       "title": "2026년 충청남도 지방보조금 관리지침",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/view.do?menuNo=500452&nttId=2171803&pageUnit=10",
-      "excerpt": "17 2026년 충청남도 지방보조금 관리지침 예산담당관 2026-02-04 4415",
+      "excerpt": "17 2026년 충청남도 지방보조금 관리지침 예산담당관 2026-02-04 4416",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1327,7 +1327,7 @@
       "region": "충남 전체",
       "title": "충청남도 보조금 관리 2년 연속(2024~2025) 지방재정대상 우수기관 선정",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/view.do?menuNo=500452&nttId=2168984&pageUnit=10",
-      "excerpt": "16 충청남도 보조금 관리 2년 연속(2024~2025) 지방재정대상 우수기관 선정 예산담당관 2025-12-17 4553",
+      "excerpt": "16 충청남도 보조금 관리 2년 연속(2024~2025) 지방재정대상 우수기관 선정 예산담당관 2025-12-17 4554",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1339,7 +1339,7 @@
       "region": "충남 전체",
       "title": "지방보조금 부정수급 집중 신고기간 운영('25. 12. 1. ~ 12. 31.)",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/view.do?menuNo=500452&nttId=2167428&pageUnit=10",
-      "excerpt": "15 지방보조금 부정수급 집중 신고기간 운영('25. 12. 1. ~ 12. 31.) 예산담당관 2025-11-25 2244",
+      "excerpt": "15 지방보조금 부정수급 집중 신고기간 운영('25. 12. 1. ~ 12. 31.) 예산담당관 2025-11-25 2245",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1363,7 +1363,7 @@
       "region": "충남 전체",
       "title": "2024 회계연도 지방보조금 총괄정산",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/view.do?menuNo=500452&nttId=2158628&pageUnit=10",
-      "excerpt": "13 2024 회계연도 지방보조금 총괄정산 예산담당관 2025-06-10 5092",
+      "excerpt": "13 2024 회계연도 지방보조금 총괄정산 예산담당관 2025-06-10 5200",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1375,7 +1375,7 @@
       "region": "충남 전체",
       "title": "2025년도 충청남도 지방보조금 관리지침",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/view.do?menuNo=500452&nttId=2150768&pageUnit=10",
-      "excerpt": "12 2025년도 충청남도 지방보조금 관리지침 예산담당관 2025-01-22 5786",
+      "excerpt": "12 2025년도 충청남도 지방보조금 관리지침 예산담당관 2025-01-22 5787",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1423,7 +1423,7 @@
       "region": "아산",
       "title": "지역 인재 양성을 위한 취·창업 역량 강화 교육 안내",
       "url": "https://sanhak.sch.ac.kr/site/workNotice/index.php?fn=view&no=2022092716415592852",
-      "excerpt": "3 공지 지역 인재 양성을 위한 취·창업 역량 강화 교육 안내 순천향대학교 산학협력단 2022.09.27 352",
+      "excerpt": "3 공지 지역 인재 양성을 위한 취·창업 역량 강화 교육 안내 순천향대학교 산학협력단 2022.09.27 363",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1435,7 +1435,151 @@
       "region": "아산",
       "title": "대학공지 (청년창업지원사업) 2022년 아산시 청년창업 성장지원사업 모집 공고",
       "url": "https://sanhak.sch.ac.kr/site/workNotice/index.php?fn=view&no=2022092716393044355",
-      "excerpt": "2 공지 대학공지 (청년창업지원사업) 2022년 아산시 청년창업 성장지원사업 모집 공고 순천향대학교 산학협력단 2022.09.27 610",
+      "excerpt": "2 공지 대학공지 (청년창업지원사업) 2022년 아산시 청년창업 성장지원사업 모집 공고 순천향대학교 산학협력단 2022.09.27 611",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "049f5ba735ded1e8da046553",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 연장 공고 2026-11-10",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261110185124371126804&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 연장 공고 2026-11-10",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "fe9658160dc4f84b22e9a30c",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] <도고아트홀> 로고 및 캐릭터 디자인 공개검증 공고 2026-11-10",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261110101343157402974&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] <도고아트홀> 로고 및 캐릭터 디자인 공개검증 공고 2026-11-10",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "05175f0eb0ec5e6337190dcf",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] <온생활문화센터 원데이클래스>수강생 모집 2026-10-29",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261029140610166720451&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] <온생활문화센터 원데이클래스>수강생 모집 2026-10-29",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "c62958454d8d6d3de5108abb",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] 2026 동호회 공간지원사업 <예술소> 참여 동호회 추가 모집 공고 2026-10-28",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261028165347166675642&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] 2026 동호회 공간지원사업 <예술소> 참여 동호회 추가 모집 공고 2026-10-28",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "46cfc10c1e5939d1a3ea3f6d",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] <송곡 은행나무 창작마루> SG MARKET:송곡에서 쏙! 셀러 모집 2026-10-21",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=202610211403541031315954&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] <송곡 은행나무 창작마루> SG MARKET:송곡에서 쏙! 셀러 모집 2026-10-21",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "5d4c1ff927e0a4d4e99ef716",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] 2026 은행나무길 거리예술제 <아트 플레이: Art Play> 체험부스 선정 결과공고 2026-10-08",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261008174053826930463&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] 2026 은행나무길 거리예술제 <아트 플레이: Art Play> 체험부스 선정 결과공고 2026-10-08",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "1f2d5545814b171ddc5e5d83",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] 2026 아산 온궁 오케스트라 제14회 정기연주회 '음악으로 떠는 세계여행' 공연 안내 및 티켓 예매 가이드 2026-09-16",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20260916140457199444344&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] 2026 아산 온궁 오케스트라 제14회 정기연주회 '음악으로 떠는 세계여행' 공연 안내 및 티켓 예매 가이드 2026-09-16",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "24d5fc44b250c68af1a0e527",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "[공지] 2026 꿈의 오케스트라 '아산' (온궁 오케스트라) 신규 단원 상시 모집 2026-04-06",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20260406164536404550588&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "[공지] 2026 꿈의 오케스트라 '아산' (온궁 오케스트라) 신규 단원 상시 모집 2026-04-06",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "cb164b2ddb977fe610e90ac7",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "201. <송곡 은행나무 창작마루> SG MARKET : 송곡에서 쏙! 셀러 선정 결과발표 2026-11-06",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261106171210589687442&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "201. <송곡 은행나무 창작마루> SG MARKET : 송곡에서 쏙! 셀러 선정 결과발표 2026-11-06",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "83e7b0087a067bea7c9cdd85",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "200. <송곡 은행나무 창작마루> SG MARKET:송곡 쏙! 셀러 모집 기간 연장 공고 2026-10-31",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261031105736594320898&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "200. <송곡 은행나무 창작마루> SG MARKET:송곡 쏙! 셀러 모집 기간 연장 공고 2026-10-31",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "10a71119bff88e099c2b197d",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "198. 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 공고 2026-10-29",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261029111639166716394&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "198. 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 공고 2026-10-29",
+      "published": null,
+      "starts": null,
+      "deadline": null
+    },
+    {
+      "id": "07c10036adaa9959f9469e16",
+      "sourceId": "s26",
+      "sourceName": "아산문화재단",
+      "region": "아산",
+      "title": "195. <송곡 은행나무 창작마루> 주말 체험프로그램 참여자 모집 2026-10-20",
+      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261020150940817558360&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
+      "excerpt": "195. <송곡 은행나무 창작마루> 주말 체험프로그램 참여자 모집 2026-10-20",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1801,157 +1945,13 @@
       "deadline": null
     },
     {
-      "id": "049f5ba735ded1e8da046553",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 연장 공고 2026-11-10",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261110185124371126804&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 연장 공고 2026-11-10",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "fe9658160dc4f84b22e9a30c",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] <도고아트홀> 로고 및 캐릭터 디자인 공개검증 공고 2026-11-10",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261110101343157402974&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] <도고아트홀> 로고 및 캐릭터 디자인 공개검증 공고 2026-11-10",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "05175f0eb0ec5e6337190dcf",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] <온생활문화센터 원데이클래스>수강생 모집 2026-10-29",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261029140610166720451&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] <온생활문화센터 원데이클래스>수강생 모집 2026-10-29",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "c62958454d8d6d3de5108abb",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] 2026 동호회 공간지원사업 <예술소> 참여 동호회 추가 모집 공고 2026-10-28",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261028165347166675642&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] 2026 동호회 공간지원사업 <예술소> 참여 동호회 추가 모집 공고 2026-10-28",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "46cfc10c1e5939d1a3ea3f6d",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] <송곡 은행나무 창작마루> SG MARKET:송곡에서 쏙! 셀러 모집 2026-10-21",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=202610211403541031315954&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] <송곡 은행나무 창작마루> SG MARKET:송곡에서 쏙! 셀러 모집 2026-10-21",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "5d4c1ff927e0a4d4e99ef716",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] 2026 은행나무길 거리예술제 <아트 플레이: Art Play> 체험부스 선정 결과공고 2026-10-08",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261008174053826930463&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] 2026 은행나무길 거리예술제 <아트 플레이: Art Play> 체험부스 선정 결과공고 2026-10-08",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "1f2d5545814b171ddc5e5d83",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] 2026 아산 온궁 오케스트라 제14회 정기연주회 '음악으로 떠는 세계여행' 공연 안내 및 티켓 예매 가이드 2026-09-16",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20260916140457199444344&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] 2026 아산 온궁 오케스트라 제14회 정기연주회 '음악으로 떠는 세계여행' 공연 안내 및 티켓 예매 가이드 2026-09-16",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "24d5fc44b250c68af1a0e527",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "[공지] 2026 꿈의 오케스트라 '아산' (온궁 오케스트라) 신규 단원 상시 모집 2026-04-06",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20260406164536404550588&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "[공지] 2026 꿈의 오케스트라 '아산' (온궁 오케스트라) 신규 단원 상시 모집 2026-04-06",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "cb164b2ddb977fe610e90ac7",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "201. <송곡 은행나무 창작마루> SG MARKET : 송곡에서 쏙! 셀러 선정 결과발표 2026-11-06",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261106171210589687442&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "201. <송곡 은행나무 창작마루> SG MARKET : 송곡에서 쏙! 셀러 선정 결과발표 2026-11-06",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "83e7b0087a067bea7c9cdd85",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "200. <송곡 은행나무 창작마루> SG MARKET:송곡 쏙! 셀러 모집 기간 연장 공고 2026-10-31",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261031105736594320898&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "200. <송곡 은행나무 창작마루> SG MARKET:송곡 쏙! 셀러 모집 기간 연장 공고 2026-10-31",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "10a71119bff88e099c2b197d",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "198. 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 공고 2026-10-29",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261029111639166716394&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "198. 2026년 도고아트홀 다문화가정 및 도고상생 지원사업 참가자 모집 공고 2026-10-29",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
-      "id": "07c10036adaa9959f9469e16",
-      "sourceId": "s26",
-      "sourceName": "아산문화재단",
-      "region": "아산",
-      "title": "195. <송곡 은행나무 창작마루> 주말 체험프로그램 참여자 모집 2026-10-20",
-      "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?category=&introduce=&m_mode=view&pds_no=20261020150940817558360&req_lev=&req_no=&req_ref=&req_step=&req_year=&sltOption=&tb_nm=tbl_common_notice&txtKeyword=",
-      "excerpt": "195. <송곡 은행나무 창작마루> 주말 체험프로그램 참여자 모집 2026-10-20",
-      "published": null,
-      "starts": null,
-      "deadline": null
-    },
-    {
       "id": "c357e8f99d0a7acdcb207757",
       "sourceId": "s23",
       "sourceName": "아산 청년아지트 나와유",
       "region": "아산",
       "title": "[공지]공간대관 이용 유의사항 안내(상업적, 종교적, 정치적 사용 금지)",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026120513514929257&tb_nm=notice",
-      "excerpt": "[공지]공간대관 이용 유의사항 안내(상업적, 종교적, 정치적 사용 금지) 청년아지트 나와유 2026-12-05 23",
+      "excerpt": "[공지]공간대관 이용 유의사항 안내(상업적, 종교적, 정치적 사용 금지) 청년아지트 나와유 2026-12-05 45",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1963,7 +1963,7 @@
       "region": "아산",
       "title": "[공지][전시 안내] 사진 커뮤니티 전시회 「시선이 머문 순간, 우리의 기록」",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026112821353157031&tb_nm=notice",
-      "excerpt": "[공지][전시 안내] 사진 커뮤니티 전시회 「시선이 머문 순간, 우리의 기록」 청년아지트 나와유 2026-11-28 881",
+      "excerpt": "[공지][전시 안내] 사진 커뮤니티 전시회 「시선이 머문 순간, 우리의 기록」 청년아지트 나와유 2026-11-28 966",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1975,7 +1975,7 @@
       "region": "아산",
       "title": "[공지]클래스 강사 모집 안내",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026110911160597905&tb_nm=notice",
-      "excerpt": "[공지]클래스 강사 모집 안내 청년아지트 나와유 2026-11-09 1166",
+      "excerpt": "[공지]클래스 강사 모집 안내 청년아지트 나와유 2026-11-09 1174",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1987,7 +1987,7 @@
       "region": "아산",
       "title": "[공지]함께 실천하는 탄소중립 - 센터 내 인쇄용지 및 종이컵 비치 변경안내",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026052216450234197&tb_nm=notice",
-      "excerpt": "[공지]함께 실천하는 탄소중립 - 센터 내 인쇄용지 및 종이컵 비치 변경안내 청년아지트 나와유 2026-05-22 1111",
+      "excerpt": "[공지]함께 실천하는 탄소중립 - 센터 내 인쇄용지 및 종이컵 비치 변경안내 청년아지트 나와유 2026-05-22 1114",
       "published": null,
       "starts": null,
       "deadline": null
@@ -1999,7 +1999,7 @@
       "region": "아산",
       "title": "[공지]아산시 청년 정장 대여 사업 운영기관 모집(4차) (~ 상시모집)",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026022013173246865&tb_nm=notice",
-      "excerpt": "[공지]아산시 청년 정장 대여 사업 운영기관 모집(4차) (~ 상시모집) 청년아지트 나와YOU 2026-02-20 1131",
+      "excerpt": "[공지]아산시 청년 정장 대여 사업 운영기관 모집(4차) (~ 상시모집) 청년아지트 나와YOU 2026-02-20 1133",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2011,7 +2011,7 @@
       "region": "아산",
       "title": "2026. 11. 23.(월) 청년아지트 나와유 배방점 3층 휴관 안내",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026111914091411954&tb_nm=notice",
-      "excerpt": "1392 2026. 11. 23.(월) 청년아지트 나와유 배방점 3층 휴관 안내 청년아지트 나와유 2026-11-19 686",
+      "excerpt": "1392 2026. 11. 23.(월) 청년아지트 나와유 배방점 3층 휴관 안내 청년아지트 나와유 2026-11-19 688",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2023,7 +2023,7 @@
       "region": "아산",
       "title": "「창업액셀러레이팅 창업사업 매니저」 채용 안내",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026111910353362780&tb_nm=notice",
-      "excerpt": "1391 「창업액셀러레이팅 창업사업 매니저」 채용 안내 청년아지트나와유 2026-11-19 461",
+      "excerpt": "1391 「창업액셀러레이팅 창업사업 매니저」 채용 안내 청년아지트나와유 2026-11-19 463",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2035,7 +2035,7 @@
       "region": "아산",
       "title": "[행사 안내] 2026 사회적 고립·은둔 예방지원 북토크쇼 참여 안내",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026111715044223987&tb_nm=notice",
-      "excerpt": "1390 [행사 안내] 2026 사회적 고립·은둔 예방지원 북토크쇼 참여 안내 청년아지트 나와유 2026-11-17 430",
+      "excerpt": "1390 [행사 안내] 2026 사회적 고립·은둔 예방지원 북토크쇼 참여 안내 청년아지트 나와유 2026-11-17 432",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2047,7 +2047,7 @@
       "region": "아산",
       "title": "2026년 12월 스터디카페 지정석 신청안내드립니다.",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026111618203409336&tb_nm=notice",
-      "excerpt": "1389 2026년 12월 스터디카페 지정석 신청안내드립니다. 청년아지트 나와유 2026-11-16 290",
+      "excerpt": "1389 2026년 12월 스터디카페 지정석 신청안내드립니다. 청년아지트 나와유 2026-11-16 294",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2059,7 +2059,7 @@
       "region": "아산",
       "title": "(무료 행사) 달~콤한 빅토리아 디저트 시식단! 친구와/가족과/연인과 함께해요! 달달 투어!",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026111315223208946&tb_nm=notice",
-      "excerpt": "1388 (무료 행사) 달~콤한 빅토리아 디저트 시식단! 친구와/가족과/연인과 함께해요! 달달 투어! 청년아지트 나와유 2026-11-13 239",
+      "excerpt": "1388 (무료 행사) 달~콤한 빅토리아 디저트 시식단! 친구와/가족과/연인과 함께해요! 달달 투어! 청년아지트 나와유 2026-11-13 242",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2071,7 +2071,7 @@
       "region": "아산",
       "title": "[모집] 2026 아산시 창업 CEO 아카데미 교육생 모집 (~11/16 선착순 마감)",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026111015081433520&tb_nm=notice",
-      "excerpt": "1387 [모집] 2026 아산시 창업 CEO 아카데미 교육생 모집 (~11/16 선착순 마감) 청년아지트 나와유 2026-11-10 430",
+      "excerpt": "1387 [모집] 2026 아산시 창업 CEO 아카데미 교육생 모집 (~11/16 선착순 마감) 청년아지트 나와유 2026-11-10 434",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2083,7 +2083,7 @@
       "region": "아산",
       "title": "(무료 행사) 쫀~득한 모찌떡 만들고, 달~콤한 캠핑 스모어쿠키 만드는 문화재 로컬 투어!",
       "url": "https://www.asan.go.kr/naeil/board/?m_mode=view&pds_no=2026110416383897916&tb_nm=notice",
-      "excerpt": "1385 (무료 행사) 쫀~득한 모찌떡 만들고, 달~콤한 캠핑 스모어쿠키 만드는 문화재 로컬 투어! 청년아지트 나와유 2026-11-04 283",
+      "excerpt": "1385 (무료 행사) 쫀~득한 모찌떡 만들고, 달~콤한 캠핑 스모어쿠키 만드는 문화재 로컬 투어! 청년아지트 나와유 2026-11-04 284",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2095,7 +2095,7 @@
       "region": "충남 전체",
       "title": "[★공지★] 농업기술원 사칭 영농자재 강매 사기 주의 안내",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234803&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "공지 [★공지★] 농업기술원 사칭 영농자재 강매 사기 주의 안내 관리자 2026-11-11 4067",
+      "excerpt": "공지 [★공지★] 농업기술원 사칭 영농자재 강매 사기 주의 안내 관리자 2026-11-11 4146",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2107,7 +2107,7 @@
       "region": "충남 전체",
       "title": "2026년도 농업기술원 산업곤충연구소 기간제근로자 채용 공고(7차)",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234874&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "499 2026년도 농업기술원 산업곤충연구소 기간제근로자 채용 공고(7차) 김은지 2026-12-04 139",
+      "excerpt": "499 2026년도 농업기술원 산업곤충연구소 기간제근로자 채용 공고(7차) 김은지 2026-12-04 192",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2119,7 +2119,7 @@
       "region": "충남 전체",
       "title": "2027년 산업곤충연구소 기간제근로자 채용 공고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234873&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "498 2027년 산업곤충연구소 기간제근로자 채용 공고 관리자 2026-12-04 143",
+      "excerpt": "498 2027년 산업곤충연구소 기간제근로자 채용 공고 관리자 2026-12-04 192",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2131,7 +2131,7 @@
       "region": "충남 전체",
       "title": "2027년도 충남농업기술원 과채연구소 기간제 근로자 채용 공고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234868&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "497 2027년도 충남농업기술원 과채연구소 기간제 근로자 채용 공고 윤성원 2026-12-03 346",
+      "excerpt": "497 2027년도 충남농업기술원 과채연구소 기간제 근로자 채용 공고 윤성원 2026-12-03 405",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2143,7 +2143,7 @@
       "region": "충남 전체",
       "title": "2027년 농업기술원 행정지원과 기간제 채용 공고(청사 방호)",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234858&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "496 2027년 농업기술원 행정지원과 기간제 채용 공고(청사 방호) 관리자 2026-12-02 401",
+      "excerpt": "496 2027년 농업기술원 행정지원과 기간제 채용 공고(청사 방호) 관리자 2026-12-02 448",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2155,7 +2155,7 @@
       "region": "충남 전체",
       "title": "2027년 구기자연구소 1차 기간제근로자 채용 공고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234857&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "495 2027년 구기자연구소 1차 기간제근로자 채용 공고 김주영 2026-12-02 590",
+      "excerpt": "495 2027년 구기자연구소 1차 기간제근로자 채용 공고 김주영 2026-12-02 694",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2167,7 +2167,7 @@
       "region": "충남 전체",
       "title": "2026년도 양념채소연구소 단기 기간제근로자(30일 미만) 4차 채용공고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234854&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "494 2026년도 양념채소연구소 단기 기간제근로자(30일 미만) 4차 채용공고 송슬기 2026-11-30 830",
+      "excerpt": "494 2026년도 양념채소연구소 단기 기간제근로자(30일 미만) 4차 채용공고 송슬기 2026-11-30 867",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2179,7 +2179,7 @@
       "region": "충남 전체",
       "title": "2026년 딸기연구소 단기 기간제근로자(30일 미만) 채용 공고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234846&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "493 2026년 딸기연구소 단기 기간제근로자(30일 미만) 채용 공고 이건우 2026-11-27 2229",
+      "excerpt": "493 2026년 딸기연구소 단기 기간제근로자(30일 미만) 채용 공고 이건우 2026-11-27 2288",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2191,7 +2191,7 @@
       "region": "충남 전체",
       "title": "충청남도농업기술원 교육관 CCTV 추가설치 행정예고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234845&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "492 충청남도농업기술원 교육관 CCTV 추가설치 행정예고 임주빈 2026-11-27 1619",
+      "excerpt": "492 충청남도농업기술원 교육관 CCTV 추가설치 행정예고 임주빈 2026-11-27 1684",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2203,7 +2203,7 @@
       "region": "충남 전체",
       "title": "2027년 충청남도농업기술원 스마트교육센터 기간제근로자 1차 채용 공고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234841&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "491 2027년 충청남도농업기술원 스마트교육센터 기간제근로자 1차 채용 공고 윤혜진 2026-11-26 1948",
+      "excerpt": "491 2027년 충청남도농업기술원 스마트교육센터 기간제근로자 1차 채용 공고 윤혜진 2026-11-26 2012",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2215,7 +2215,7 @@
       "region": "충남 전체",
       "title": "2026년도 스마트농업연구과 데이터분석팀 단기 기간제근로자(30일 미만) 채용 공고",
       "url": "https://cnnongup.chungnam.go.kr/board/B0013.cs?act=read&articleId=234840&m=56&pageUnit=10&searchCondition=&searchEndDt=&searchKeyword=&searchStartDt=",
-      "excerpt": "490 2026년도 스마트농업연구과 데이터분석팀 단기 기간제근로자(30일 미만) 채용 공고 관리자 2026-11-26 1379",
+      "excerpt": "490 2026년도 스마트농업연구과 데이터분석팀 단기 기간제근로자(30일 미만) 채용 공고 관리자 2026-11-26 1432",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2779,7 +2779,7 @@
       "region": "충남 전체",
       "title": "교육 사회연대경제기업 실무 역량강화 교육[신협 얼마에요 연계 교육]",
       "url": "https://www.cnse.kr/app/board/view?code=2431&md_id=center_news",
-      "excerpt": "공지 교육 사회연대경제기업 실무 역량강화 교육[신협 얼마에요 연계 교육] 교육 사회연대경제기업 실무 역량강화 교육[신협 얼마에요 연계 교육] 관리자 | 2026-12-01 | 106 관리자 2026-12-01 106",
+      "excerpt": "공지 교육 사회연대경제기업 실무 역량강화 교육[신협 얼마에요 연계 교육] 교육 사회연대경제기업 실무 역량강화 교육[신협 얼마에요 연계 교육] 관리자 | 2026-12-01 | 115 관리자 2026-12-01 115",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2791,7 +2791,7 @@
       "region": "충남 전체",
       "title": "공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 추가 선정 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2430&md_id=center_news",
-      "excerpt": "공지 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 추가 선정 공고 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 추가 선정 공고 운영자 | 2026-12-01 | 121 운영자 2026-12-01 121",
+      "excerpt": "공지 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 추가 선정 공고 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 추가 선정 공고 운영자 | 2026-12-01 | 131 운영자 2026-12-01 131",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2803,7 +2803,7 @@
       "region": "충남 전체",
       "title": "공지 「2026 사회연대경제 크리스마스 놀이터」2회차 참가자 선정 결과",
       "url": "https://www.cnse.kr/app/board/view?code=2429&md_id=center_news",
-      "excerpt": "공지 공지 「2026 사회연대경제 크리스마스 놀이터」2회차 참가자 선정 결과 공지 「2026 사회연대경제 크리스마스 놀이터」2회차 참가자 선정 결과 운영자 | 2026-11-30 | 927 운영자 2026-11-30 927",
+      "excerpt": "공지 공지 「2026 사회연대경제 크리스마스 놀이터」2회차 참가자 선정 결과 공지 「2026 사회연대경제 크리스마스 놀이터」2회차 참가자 선정 결과 운영자 | 2026-11-30 | 936 운영자 2026-11-30 936",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2815,7 +2815,7 @@
       "region": "충남 전체",
       "title": "공고 『사회연대경제 청년 일경험 시범사업』 제6차 참여기업 추가 모집 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2428&md_id=center_news",
-      "excerpt": "공지 공고 『사회연대경제 청년 일경험 시범사업』 제6차 참여기업 추가 모집 공고 공고 『사회연대경제 청년 일경험 시범사업』 제6차 참여기업 추가 모집 공고 운영자 | 2026-11-25 | 370 운영자 2026-11-25 370",
+      "excerpt": "공지 공고 『사회연대경제 청년 일경험 시범사업』 제6차 참여기업 추가 모집 공고 공고 『사회연대경제 청년 일경험 시범사업』 제6차 참여기업 추가 모집 공고 운영자 | 2026-11-25 | 386 운영자 2026-11-25 386",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2827,7 +2827,7 @@
       "region": "충남 전체",
       "title": "공고 『사회연대경제 청년 일경험 시범사업』제6차 참여청년 모집 수정 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2427&md_id=center_news",
-      "excerpt": "공지 공고 『사회연대경제 청년 일경험 시범사업』제6차 참여청년 모집 수정 공고 공고 『사회연대경제 청년 일경험 시범사업』제6차 참여청년 모집 수정 공고 운영자 | 2026-11-25 | 464 운영자 2026-11-25 464",
+      "excerpt": "공지 공고 『사회연대경제 청년 일경험 시범사업』제6차 참여청년 모집 수정 공고 공고 『사회연대경제 청년 일경험 시범사업』제6차 참여청년 모집 수정 공고 운영자 | 2026-11-25 | 478 운영자 2026-11-25 478",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2839,7 +2839,7 @@
       "region": "충남 전체",
       "title": "공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 선정 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2426&md_id=center_news",
-      "excerpt": "공지 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 선정 공고 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 선정 공고 운영자 | 2026-11-25 | 235 운영자 2026-11-25 235",
+      "excerpt": "공지 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 선정 공고 공고 『사회연대경제 청년 일경험사업 시범사업』 제6차 참여기업 선정 공고 운영자 | 2026-11-25 | 245 운영자 2026-11-25 245",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2851,7 +2851,7 @@
       "region": "충남 전체",
       "title": "행사 제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스 안내",
       "url": "https://www.cnse.kr/app/board/view?code=2425&md_id=center_news",
-      "excerpt": "공지 행사 제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스 안내 행사 제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스 안내 운영자 | 2026-11-25 | 178 운영자 2026-11-25 178",
+      "excerpt": "공지 행사 제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스 안내 행사 제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스 안내 운영자 | 2026-11-25 | 187 운영자 2026-11-25 187",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2863,7 +2863,7 @@
       "region": "충남 전체",
       "title": "공고 [2026 프로젝트. 상생] 6차산업+ 인증 지원사업 지원대상기업 선정 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2422&md_id=center_news",
-      "excerpt": "공지 공고 [2026 프로젝트. 상생] 6차산업+ 인증 지원사업 지원대상기업 선정 공고 공고 [2026 프로젝트. 상생] 6차산업+ 인증 지원사업 지원대상기업 선정 공고 관리자 | 2026-11-23 | 83 관리자 2026-11-23 83",
+      "excerpt": "공지 공고 [2026 프로젝트. 상생] 6차산업+ 인증 지원사업 지원대상기업 선정 공고 공고 [2026 프로젝트. 상생] 6차산업+ 인증 지원사업 지원대상기업 선정 공고 관리자 | 2026-11-23 | 89 관리자 2026-11-23 89",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2875,7 +2875,7 @@
       "region": "충남 전체",
       "title": "공고 [2026 프로젝트. 상생] 쇼미더임팩트 시즌6 결선 방청단 모집",
       "url": "https://www.cnse.kr/app/board/view?code=2421&md_id=center_news",
-      "excerpt": "공지 공고 [2026 프로젝트. 상생] 쇼미더임팩트 시즌6 결선 방청단 모집 공고 [2026 프로젝트. 상생] 쇼미더임팩트 시즌6 결선 방청단 모집 관리자 | 2026-11-20 | 351 관리자 2026-11-20 351",
+      "excerpt": "공지 공고 [2026 프로젝트. 상생] 쇼미더임팩트 시즌6 결선 방청단 모집 공고 [2026 프로젝트. 상생] 쇼미더임팩트 시즌6 결선 방청단 모집 관리자 | 2026-11-20 | 358 관리자 2026-11-20 358",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2887,7 +2887,7 @@
       "region": "충남 전체",
       "title": "공고 AX마케팅 콘텐츠 제작 역량강화 지원사업 선정공고",
       "url": "https://www.cnse.kr/app/board/view?code=2417&md_id=center_news",
-      "excerpt": "공지 공고 AX마케팅 콘텐츠 제작 역량강화 지원사업 선정공고 공고 AX마케팅 콘텐츠 제작 역량강화 지원사업 선정공고 관리자 | 2026-11-13 | 316 관리자 2026-11-13 316",
+      "excerpt": "공지 공고 AX마케팅 콘텐츠 제작 역량강화 지원사업 선정공고 공고 AX마케팅 콘텐츠 제작 역량강화 지원사업 선정공고 관리자 | 2026-11-13 | 323 관리자 2026-11-13 323",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2899,7 +2899,7 @@
       "region": "충남 전체",
       "title": "공지 「2026 사회연대경제 크리스마스 놀이터」1회차 참가자 선정 결과",
       "url": "https://www.cnse.kr/app/board/view?code=2416&md_id=center_news",
-      "excerpt": "공지 공지 「2026 사회연대경제 크리스마스 놀이터」1회차 참가자 선정 결과 공지 「2026 사회연대경제 크리스마스 놀이터」1회차 참가자 선정 결과 운영자 | 2026-11-11 | 677 운영자 2026-11-11 677",
+      "excerpt": "공지 공지 「2026 사회연대경제 크리스마스 놀이터」1회차 참가자 선정 결과 공지 「2026 사회연대경제 크리스마스 놀이터」1회차 참가자 선정 결과 운영자 | 2026-11-11 | 681 운영자 2026-11-11 681",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2911,7 +2911,7 @@
       "region": "충남 전체",
       "title": "공고 [2026 프로젝트. 상생] 「쇼미더임팩트 시즌6」예선심사 선정공고",
       "url": "https://www.cnse.kr/app/board/view?code=2413&md_id=center_news",
-      "excerpt": "공지 공고 [2026 프로젝트. 상생] 「쇼미더임팩트 시즌6」예선심사 선정공고 공고 [2026 프로젝트. 상생] 「쇼미더임팩트 시즌6」예선심사 선정공고 관리자 | 2026-11-04 | 361 관리자 2026-11-04 361",
+      "excerpt": "공지 공고 [2026 프로젝트. 상생] 「쇼미더임팩트 시즌6」예선심사 선정공고 공고 [2026 프로젝트. 상생] 「쇼미더임팩트 시즌6」예선심사 선정공고 관리자 | 2026-11-04 | 362 관리자 2026-11-04 362",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2923,7 +2923,7 @@
       "region": "충남 전체",
       "title": "공고 「AX마케팅 콘텐츠 제작 역량강화 지원사업 」참여기업 모집공고",
       "url": "https://www.cnse.kr/app/board/view?code=2409&md_id=center_news",
-      "excerpt": "공지 공고 「AX마케팅 콘텐츠 제작 역량강화 지원사업 」참여기업 모집공고 공고 「AX마케팅 콘텐츠 제작 역량강화 지원사업 」참여기업 모집공고 운영자 | 2026-10-30 | 2,577 운영자 2026-10-30 2,577",
+      "excerpt": "공지 공고 「AX마케팅 콘텐츠 제작 역량강화 지원사업 」참여기업 모집공고 공고 「AX마케팅 콘텐츠 제작 역량강화 지원사업 」참여기업 모집공고 운영자 | 2026-10-30 | 2,583 운영자 2026-10-30 2,583",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2935,7 +2935,7 @@
       "region": "충남 전체",
       "title": "공고 [2026 프로젝트. 상생]「쇼미더임팩트 시즌6」서류 심사 선정 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2408&md_id=center_news",
-      "excerpt": "공지 공고 [2026 프로젝트. 상생]「쇼미더임팩트 시즌6」서류 심사 선정 공고 공고 [2026 프로젝트. 상생]「쇼미더임팩트 시즌6」서류 심사 선정 공고 운영자 | 2026-10-29 | 278 운영자 2026-10-29 278",
+      "excerpt": "공지 공고 [2026 프로젝트. 상생]「쇼미더임팩트 시즌6」서류 심사 선정 공고 공고 [2026 프로젝트. 상생]「쇼미더임팩트 시즌6」서류 심사 선정 공고 운영자 | 2026-10-29 | 280 운영자 2026-10-29 280",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2947,7 +2947,7 @@
       "region": "충남 전체",
       "title": "공고 충남사회적경제지원센터 2026년 제3차 직원 공개채용 최종합격자 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2407&md_id=center_news",
-      "excerpt": "공지 공고 충남사회적경제지원센터 2026년 제3차 직원 공개채용 최종합격자 공고 공고 충남사회적경제지원센터 2026년 제3차 직원 공개채용 최종합격자 공고 관리자 | 2026-10-29 | 322 관리자 2026-10-29 322",
+      "excerpt": "공지 공고 충남사회적경제지원센터 2026년 제3차 직원 공개채용 최종합격자 공고 공고 충남사회적경제지원센터 2026년 제3차 직원 공개채용 최종합격자 공고 관리자 | 2026-10-29 | 323 관리자 2026-10-29 323",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2959,7 +2959,7 @@
       "region": "충남 전체",
       "title": "공고 [2026 프로젝트. 상생] 6차 산업 인증 지원사업 심사대상기업 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2403&md_id=center_news",
-      "excerpt": "공지 공고 [2026 프로젝트. 상생] 6차 산업 인증 지원사업 심사대상기업 공고 공고 [2026 프로젝트. 상생] 6차 산업 인증 지원사업 심사대상기업 공고 관리자 | 2026-10-20 | 336 관리자 2026-10-20 336",
+      "excerpt": "공지 공고 [2026 프로젝트. 상생] 6차 산업 인증 지원사업 심사대상기업 공고 공고 [2026 프로젝트. 상생] 6차 산업 인증 지원사업 심사대상기업 공고 관리자 | 2026-10-20 | 338 관리자 2026-10-20 338",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2971,7 +2971,7 @@
       "region": "충남 전체",
       "title": "도청 MG동행 사회연대경제조직 특례보증대출 안내",
       "url": "https://www.cnse.kr/app/board/view?code=2392&md_id=center_news",
-      "excerpt": "공지 도청 MG동행 사회연대경제조직 특례보증대출 안내 도청 MG동행 사회연대경제조직 특례보증대출 안내 관리자 | 2026-10-01 | 607 관리자 2026-10-01 607",
+      "excerpt": "공지 도청 MG동행 사회연대경제조직 특례보증대출 안내 도청 MG동행 사회연대경제조직 특례보증대출 안내 관리자 | 2026-10-01 | 611 관리자 2026-10-01 611",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2983,7 +2983,7 @@
       "region": "충남 전체",
       "title": "교육 2026년 사회적가치지표(SVI) 맞춤형 컨설팅 참여기업 모집",
       "url": "https://www.cnse.kr/app/board/view?code=2305&md_id=center_news",
-      "excerpt": "공지 교육 2026년 사회적가치지표(SVI) 맞춤형 컨설팅 참여기업 모집 교육 2026년 사회적가치지표(SVI) 맞춤형 컨설팅 참여기업 모집 운영자 | 2026-04-29 | 1,634 운영자 2026-04-29 1,634",
+      "excerpt": "공지 교육 2026년 사회적가치지표(SVI) 맞춤형 컨설팅 참여기업 모집 교육 2026년 사회적가치지표(SVI) 맞춤형 컨설팅 참여기업 모집 운영자 | 2026-04-29 | 1,635 운영자 2026-04-29 1,635",
       "published": null,
       "starts": null,
       "deadline": null
@@ -2995,7 +2995,7 @@
       "region": "충남 전체",
       "title": "공고 2026 충남 사회적경제 혁신타운 투어 프로그램 참여기관·단체 모집 공고",
       "url": "https://www.cnse.kr/app/board/view?code=2272&md_id=center_news",
-      "excerpt": "공지 공고 2026 충남 사회적경제 혁신타운 투어 프로그램 참여기관·단체 모집 공고 공고 2026 충남 사회적경제 혁신타운 투어 프로그램 참여기관·단체 모집 공고 운영자 | 2026-03-11 | 957 운영자 2026-03-11 957",
+      "excerpt": "공지 공고 2026 충남 사회적경제 혁신타운 투어 프로그램 참여기관·단체 모집 공고 공고 2026 충남 사회적경제 혁신타운 투어 프로그램 참여기관·단체 모집 공고 운영자 | 2026-03-11 | 958 운영자 2026-03-11 958",
       "published": null,
       "starts": null,
       "deadline": null
@@ -3007,7 +3007,7 @@
       "region": "충남 전체",
       "title": "공고 2026 경영지원 플랫폼 씨앗 컨설팅 참여기업 모집공고",
       "url": "https://www.cnse.kr/app/board/view?code=2271&md_id=center_news",
-      "excerpt": "공지 공고 2026 경영지원 플랫폼 씨앗 컨설팅 참여기업 모집공고 공고 2026 경영지원 플랫폼 씨앗 컨설팅 참여기업 모집공고 운영자 | 2026-03-11 | 1,839 운영자 2026-03-11 1,839",
+      "excerpt": "공지 공고 2026 경영지원 플랫폼 씨앗 컨설팅 참여기업 모집공고 공고 2026 경영지원 플랫폼 씨앗 컨설팅 참여기업 모집공고 운영자 | 2026-03-11 | 1,842 운영자 2026-03-11 1,842",
       "published": null,
       "starts": null,
       "deadline": null
@@ -3019,7 +3019,7 @@
       "region": "아산",
       "title": "아산시 신창면 공고 제2026-84호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82188&no=257",
-      "excerpt": "422 아산시 신창면 공고 제2026-84호 2026년 주민등록 사실조사에 따른 장기거주불명자 직권조치 결과 공고 신창면 2026-12-04 2026-12-04 ~ 2026-12-11",
+      "excerpt": "272 아산시 신창면 공고 제2026-84호 2026년 주민등록 사실조사에 따른 장기거주불명자 직권조치 결과 공고 신창면 2026-12-04 2026-12-04 ~ 2026-12-11",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3031,7 +3031,7 @@
       "region": "아산",
       "title": "아산시 공고 제2026-4208호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82120&no=257",
-      "excerpt": "421 아산시 공고 제2026-4208호 2027년 유해야생동물 피해방지단 모집 공고 환경보전과 2026-12-04 2026-12-04 ~ 2026-12-18",
+      "excerpt": "271 아산시 공고 제2026-4208호 2027년 유해야생동물 피해방지단 모집 공고 환경보전과 2026-12-04 2026-12-04 ~ 2026-12-18",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3043,7 +3043,7 @@
       "region": "아산",
       "title": "아산시 공고 제2026-4243호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82177&no=257",
-      "excerpt": "420 아산시 공고 제2026-4243호 어린이집 우선인가 대상자 모집 공고[배방필하우스리버시티] 아동보육과 2026-12-04 2026-12-04 ~ 2026-12-28",
+      "excerpt": "270 아산시 공고 제2026-4243호 어린이집 우선인가 대상자 모집 공고[배방필하우스리버시티] 아동보육과 2026-12-04 2026-12-04 ~ 2026-12-28",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3055,7 +3055,7 @@
       "region": "아산",
       "title": "아산시 공고 제2026-4246호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82183&no=257",
-      "excerpt": "419 아산시 공고 제2026-4246호 농업생산기반시설이나 용수의 사용허가 신청에 따른 주민 의견 청취 공고 건설정책과 2026-12-04 2026-12-04 ~ 2026-12-18",
+      "excerpt": "269 아산시 공고 제2026-4246호 농업생산기반시설이나 용수의 사용허가 신청에 따른 주민 의견 청취 공고 건설정책과 2026-12-04 2026-12-04 ~ 2026-12-18",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3067,7 +3067,7 @@
       "region": "아산",
       "title": "아산시 고시 제2026-390호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82132&no=257",
-      "excerpt": "418 아산시 고시 제2026-390호 도로구역 결정(변경) 정정 고시[시도15호(신성~죽산) 개설공사] 도로시설과 2026-12-04 2026-12-04 ~ 2026-12-24",
+      "excerpt": "268 아산시 고시 제2026-390호 도로구역 결정(변경) 정정 고시[시도15호(신성~죽산) 개설공사] 도로시설과 2026-12-04 2026-12-04 ~ 2026-12-24",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3079,7 +3079,7 @@
       "region": "아산",
       "title": "아산시 인주면 공고 제2026-75호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82228&no=257",
-      "excerpt": "417 아산시 인주면 공고 제2026-75호 2026년 주민등록 사실조사에 따른 무단전출자 직권조치 결과 공고 인주면 2026-12-04 2026-12-04 ~ 2026-12-14",
+      "excerpt": "267 아산시 인주면 공고 제2026-75호 2026년 주민등록 사실조사에 따른 무단전출자 직권조치 결과 공고 인주면 2026-12-04 2026-12-04 ~ 2026-12-14",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3091,7 +3091,7 @@
       "region": "아산",
       "title": "아산시 공고 제2026-4268호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82218&no=257",
-      "excerpt": "416 아산시 공고 제2026-4268호 소나무류 반출금지구역 추가 지정 공고(득산동, 신창, 선장, 도고) 산림과 2026-12-04 2026-12-04 ~ 2027-01-03",
+      "excerpt": "266 아산시 공고 제2026-4268호 소나무류 반출금지구역 추가 지정 공고(득산동, 신창, 선장, 도고) 산림과 2026-12-04 2026-12-04 ~ 2027-01-03",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3103,7 +3103,7 @@
       "region": "아산",
       "title": "아산시 공고 제2026-4273호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82225&no=257",
-      "excerpt": "415 아산시 공고 제2026-4273호 지방세 체납자 부동산 압류 통지서 공시송달 징수과 2026-12-04 2026-12-04 ~ 2026-12-18",
+      "excerpt": "265 아산시 공고 제2026-4273호 지방세 체납자 부동산 압류 통지서 공시송달 징수과 2026-12-04 2026-12-04 ~ 2026-12-18",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3115,7 +3115,7 @@
       "region": "아산",
       "title": "아산시 고시 제2026-397호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82213&no=257",
-      "excerpt": "414 아산시 고시 제2026-397호 2026년 제2회 일반 및 특별회계 세입세출 추가경정예산 고시 기획예산과 2026-12-04 2026-12-04 ~ 2026-12-17",
+      "excerpt": "264 아산시 고시 제2026-397호 2026년 제2회 일반 및 특별회계 세입세출 추가경정예산 고시 기획예산과 2026-12-04 2026-12-04 ~ 2026-12-17",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3127,7 +3127,7 @@
       "region": "아산",
       "title": "아산시 고시 제2026-398호",
       "url": "https://asan.go.kr/main/cms/?m_mode=view&mgt_no=82220&no=257",
-      "excerpt": "413 아산시 고시 제2026-398호 도로명주소 폐지 고시 토지관리과 2026-12-04 2026-12-04 ~ 2026-12-14",
+      "excerpt": "263 아산시 고시 제2026-398호 도로명주소 폐지 고시 토지관리과 2026-12-04 2026-12-04 ~ 2026-12-14",
       "published": "2026-12-04",
       "starts": null,
       "deadline": null
@@ -3497,9 +3497,9 @@
       "sourceId": "s9",
       "sourceName": "씨앗 — 사회적경제 지원정보",
       "region": "충남 전체",
-      "title": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 D-14 마감일 2026-12-20 교육/행사/네트워크 기타지원/공고 [충청남도 가족센터] 가족친화 기업과 함께하는 가족문화 체험 프로그램 신청 안내 등록일 2026-02-02 충청남도가족센터 조회 1,810",
+      "title": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 D-14 마감일 2026-12-20 교육/행사/네트워크 기타지원/공고 [충청남도 가족센터] 가족친화 기업과 함께하는 가족문화 체험 프로그램 신청 안내 등록일 2026-02-02 충청남도가족센터 조회 1,814",
       "url": "https://seeat.cnse.kr/app/informed_source/view?category_code=202&code=14928&md_id=informed_source&mode=deadline&recruit=open",
-      "excerpt": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 D-14 마감일 2026-12-20 교육/행사/네트워크 기타지원/공고 [충청남도 가족센터] 가족친화 기업과 함께하는 가족문화 체험 프로그램 신청 안내 등록일 2026-02-02 충청남도가족센터 조회 1,810",
+      "excerpt": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 D-14 마감일 2026-12-20 교육/행사/네트워크 기타지원/공고 [충청남도 가족센터] 가족친화 기업과 함께하는 가족문화 체험 프로그램 신청 안내 등록일 2026-02-02 충청남도가족센터 조회 1,814",
       "published": "2026-02-02",
       "starts": null,
       "deadline": null
@@ -3509,9 +3509,9 @@
       "sourceId": "s9",
       "sourceName": "씨앗 — 사회적경제 지원정보",
       "region": "충남 전체",
-      "title": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 상시 기타지원/공고 (한국디자인진흥원) 사회적기업 디자인사업 디자이너 pool 모집 등록일 2023-06-28 운영자 조회 2,269",
+      "title": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 상시 기타지원/공고 (한국디자인진흥원) 사회적기업 디자인사업 디자이너 pool 모집 등록일 2023-06-28 운영자 조회 2,270",
       "url": "https://seeat.cnse.kr/app/informed_source/view?category_code=202&code=2779&md_id=informed_source&mode=deadline&recruit=open",
-      "excerpt": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 상시 기타지원/공고 (한국디자인진흥원) 사회적기업 디자인사업 디자이너 pool 모집 등록일 2023-06-28 운영자 조회 2,269",
+      "excerpt": "예비창업/육성사업팀 외 4건 예비창업/육성사업팀 (예비)사회적기업 (예비)마을기업 (사회적)협동조합 자활기업/사업단 상시 기타지원/공고 (한국디자인진흥원) 사회적기업 디자인사업 디자이너 pool 모집 등록일 2023-06-28 운영자 조회 2,270",
       "published": "2023-06-28",
       "starts": null,
       "deadline": null
